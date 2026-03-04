@@ -1,0 +1,16 @@
+# build directory
+build/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+
+# binaries
+*.out
+*.o
+*.so
+*.a
+
+# editor
+.vscode/
+.idea/
